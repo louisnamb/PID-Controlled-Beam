@@ -80,6 +80,7 @@
         <a href="#overview" class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">Overview</a>
         <a href="#hardware-cad" class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">Hardware &amp; CAD</a>
         <a href="#build-log" class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">Build Log</a>
+        <a href="#architecture" class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">Code</a>
         <a href="#media" class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">Media</a>
         <a href="https://github.com/louisnamb/PID-Controlled-Beam/tree/main" target="_blank" rel="noopener noreferrer"
            class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors inline-flex items-center gap-1">
@@ -121,6 +122,7 @@
         <a href="#overview" class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">Overview</a>
         <a href="#hardware-cad" class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">Hardware &amp; CAD</a>
         <a href="#build-log" class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">Build Log</a>
+        <a href="#architecture" class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">Code</a>
         <a href="#media" class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">Media</a>
         <a href="https://github.com/louisnamb/PID-Controlled-Beam/tree/main" target="_blank" rel="noopener noreferrer"
            class="mobile-link py-1 hover:text-[#3b7bb5] dark:hover:text-[#7db7e8]">GitHub &rarr;</a>
@@ -184,176 +186,4 @@
 
         <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
           <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Final PID Gains</p>
-          <p class="text-sm font-mono font-medium text-[#2c6294] dark:text-[#7db7e8]">Kp 0.9 | Ki 0.1 | Kd 0.3</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Output centered at +90°</p>
-        </div>
-
-        <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
-          <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Loop Time</p>
-          <p class="text-sm font-mono font-semibold text-gray-900 dark:text-white">dt = 0.02 s (50 Hz)</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Non-blocking millis() timer</p>
-        </div>
-
-        <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
-          <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Actuator</p>
-          <p class="text-sm font-semibold text-gray-900 dark:text-white">MG90S Metal-Gear Servo</p>
-          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Upgraded from plastic 9g</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. HARDWARE & CAD SHOWCASE -->
-    <section id="hardware-cad" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-        <div>
-          <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">01 / CAD &amp; Mechanics</p>
-          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Hardware &amp; CAD</h2>
-        </div>
-        <p class="text-sm text-gray-500 dark:text-gray-400">
-          Click any CAD render to inspect full-size. Designed in Onshape &amp; printed on a QIDI Q2.
-        </p>
-      </div>
-
-      <!-- 2-Column / Grid CAD Gallery -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-
-        <!-- Card 1 (spans 2 cols on lg for featured look) -->
-        <button type="button"
-          class="cad-card lg:col-span-2 group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
-          data-title="Complete Ball-and-Beam Assembly"
-          data-caption="Full Onshape assembly combining the ribbed baseplate, A-frame support stand, low-mass U-channel balance beam, and compact servo mount aligned in one vertical plane."
-          data-file="images/assembly.png">
-          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
-            <img src="images/assembly.png" alt="Complete Ball-and-Beam Assembly CAD Render"
-                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
-            <span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[11px] font-mono bg-white/85 dark:bg-[#191d24]/90 border border-gray-200 dark:border-[#272c36] text-gray-600 dark:text-gray-300">
-              Click to zoom
-            </span>
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
-              Complete Ball-and-Beam Assembly
-            </h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
-              Onshape multi-part assembly with coplanar servo horn and beam pivot geometry.
-            </p>
-          </div>
-        </button>
-
-        <!-- Card 2 -->
-        <button type="button"
-          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
-          data-title="A-Frame Beam Support Stand"
-          data-caption="Tapered upright support with triangular stiffening rib and dual M4 mounting feet to prevent lateral flexing and pivot sag under load."
-          data-file="images/servo%20holder.png">
-          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
-            <img src="images/servo%20holder.png" alt="A-Frame Beam Support Stand CAD Render"
-                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
-              A-Frame Beam Support Stand
-            </h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
-              Includes triangular stiffening rib and M4 baseplate clamping ears.
-            </p>
-          </div>
-        </button>
-
-        <!-- Card 3 -->
-        <button type="button"
-          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
-          data-title="Rigid Clevis Connecting Link"
-          data-caption="3D-printed dual-fork clevis pushrod replacing the temporary bent paperclip. Eliminates backlash, flex, and side-to-side twist during rapid PID reversals."
-          data-file="images/servo%20arm.png">
-          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
-            <img src="images/servo%20arm.png" alt="Rigid Clevis Connecting Link CAD Render"
-                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
-              Rigid Clevis Connecting Link
-            </h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
-              Forked ends eliminate paperclip backlash and out-of-plane twist.
-            </p>
-          </div>
-        </button>
-
-        <!-- Card 4 -->
-        <button type="button"
-          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
-          data-title="Ribbed Baseplate with Central T-Slot"
-          data-caption="186 mm stiffened baseplate featuring recessed weight-saving ribs and a central spine slot for adjustable M4 clamping of the beam stand and servo mount."
-          data-file="images/base%20plate.png">
-          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
-            <img src="images/base%20plate.png" alt="Ribbed Baseplate with Central T-Slot CAD Render"
-                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
-              Ribbed Baseplate with Central T-Slot
-            </h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
-              M4 clamping slot down the central spine; printed at 3–4 walls / 15% infill.
-            </p>
-          </div>
-        </button>
-
-        <!-- Card 5 -->
-        <button type="button"
-          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
-          data-title="Curved U-Channel Balance Beam"
-          data-caption="Low-mass ~60 g curved track guiding a 2.7 g ping pong ball straight toward the HC-SR04 ultrasonic sensor. Printed with 2 walls and 8% infill to minimize rotational inertia."
-          data-file="images/beam.png">
-          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
-            <img src="images/beam.png" alt="Curved U-Channel Balance Beam CAD Render"
-                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
-              Curved U-Channel Balance Beam
-            </h3>
-            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
-              Low-mass 60 g track guiding the ping pong ball cleanly to the sensor.
-            </p>
-          </div>
-        </button>
-
-      </div>
-
-      <!-- Hardware & Tools Pill List -->
-      <div class="mt-8 flex flex-wrap items-center gap-2">
-        <span class="text-xs font-mono text-gray-500 dark:text-gray-400 mr-2">Hardware &amp; Tools:</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">Freenove ESP32-S3 WROOM</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">HC-SR04 Ultrasonic Sensor</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">MG90S Metal-Gear Micro Servo</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">Onshape CAD</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">QIDI Q2 3D Printer</span>
-        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">M4 Fasteners &amp; Jam Nuts</span>
-      </div>
-    </section>
-
-    <!-- 3. ENGINEERING BUILD LOG & DEBUGGING NOTES -->
-    <section id="build-log" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
-      <div class="mb-8">
-        <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">02 / Engineering Notes</p>
-        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Build Log &amp; Debugging</h2>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-        <!-- Control & Firmware Iterations -->
-        <div class="p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
-          <div class="flex items-center justify-between mb-6 pb-4 border-b border-gray-200 dark:border-[#272c36]">
-            <h3 class="font-semibold text-base text-gray-900 dark:text-white">Control &amp; Firmware Iterations</h3>
-            <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-[#3b7bb5]/10 text-[#2c6294] dark:bg-[#7db7e8]/10 dark:text-[#7db7e8]">
-              ESP32-S3 / C++
-            </span>
-          </div>
-
-          <ol class="relative border-l border-gray-200 dark:border-[#272c36] ml-2 space-y-6">
-            <li class="ml-5">
-              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-gray-100 dark:bg-[#272c36] ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-gray-600 dark:text-gray-300">1</span>
-              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Initial Instability</h4>
-              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-
+          <p class="text-sm font-mono font-medium text-[#2c6294] dark:text-[#7db7e8]">Kp 0.9 | Ki 0.05 | Kd 0.3

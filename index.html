@@ -186,4 +186,600 @@
 
         <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
           <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Final PID Gains</p>
-          <p class="text-sm font-mono font-medium text-[#2c6294] dark:text-[#7db7e8]">Kp 0.9 | Ki 0.05 | Kd 0.3
+          <p class="text-sm font-mono font-medium text-[#2c6294] dark:text-[#7db7e8]">Kp 0.9 | Ki 0.05 | Kd 0.3</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Output centered at +90°</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Loop Time</p>
+          <p class="text-sm font-mono font-semibold text-gray-900 dark:text-white">dt = 0.02 s (50 Hz)</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Non-blocking millis() timer</p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <p class="text-[11px] font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">Actuator</p>
+          <p class="text-sm font-semibold text-gray-900 dark:text-white">MG90S Metal-Gear Servo</p>
+          <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Upgraded from plastic 9g</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HARDWARE & CAD SHOWCASE -->
+    <section id="hardware-cad" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">01 / CAD &amp; Mechanics</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Hardware &amp; CAD</h2>
+        </div>
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          Click any CAD render to inspect full-size. Designed in Onshape &amp; printed on a QIDI Q2.
+        </p>
+      </div>
+
+      <!-- 2-Column / Grid CAD Gallery -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Card 1 (spans 2 cols on lg for featured look) -->
+        <button type="button"
+          class="cad-card lg:col-span-2 group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
+          data-title="Complete Ball-and-Beam Assembly"
+          data-caption="Full Onshape assembly combining the ribbed baseplate, A-frame support stand, low-mass U-channel balance beam, and compact servo mount aligned in one vertical plane."
+          data-file="images/assembly.png">
+          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
+            <img src="images/assembly.png" alt="Complete Ball-and-Beam Assembly CAD Render"
+                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+            <span class="absolute top-3 right-3 px-2 py-0.5 rounded text-[11px] font-mono bg-white/85 dark:bg-[#191d24]/90 border border-gray-200 dark:border-[#272c36] text-gray-600 dark:text-gray-300">
+              Click to zoom
+            </span>
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
+              Complete Ball-and-Beam Assembly
+            </h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Onshape multi-part assembly with coplanar servo horn and beam pivot geometry.
+            </p>
+          </div>
+        </button>
+
+        <!-- Card 2 -->
+        <button type="button"
+          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
+          data-title="A-Frame Beam Support Stand"
+          data-caption="Tapered upright support with triangular stiffening rib and dual M4 mounting feet to prevent lateral flexing and pivot sag under load."
+          data-file="images/servo%20holder.png">
+          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
+            <img src="images/servo%20holder.png" alt="A-Frame Beam Support Stand CAD Render"
+                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
+              A-Frame Beam Support Stand
+            </h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Includes triangular stiffening rib and M4 baseplate clamping ears.
+            </p>
+          </div>
+        </button>
+
+        <!-- Card 3 -->
+        <button type="button"
+          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
+          data-title="Rigid Clevis Connecting Link"
+          data-caption="3D-printed dual-fork clevis pushrod replacing the temporary bent paperclip. Eliminates backlash, flex, and side-to-side twist during rapid PID reversals."
+          data-file="images/servo%20arm.png">
+          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
+            <img src="images/servo%20arm.png" alt="Rigid Clevis Connecting Link CAD Render"
+                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
+              Rigid Clevis Connecting Link
+            </h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Forked ends eliminate paperclip backlash and out-of-plane twist.
+            </p>
+          </div>
+        </button>
+
+        <!-- Card 4 -->
+        <button type="button"
+          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
+          data-title="Ribbed Baseplate with Central T-Slot"
+          data-caption="186 mm stiffened baseplate featuring recessed weight-saving ribs and a central spine slot for adjustable M4 clamping of the beam stand and servo mount."
+          data-file="images/base%20plate.png">
+          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
+            <img src="images/base%20plate.png" alt="Ribbed Baseplate with Central T-Slot CAD Render"
+                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
+              Ribbed Baseplate with Central T-Slot
+            </h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              M4 clamping slot down the central spine; printed at 3–4 walls / 15% infill.
+            </p>
+          </div>
+        </button>
+
+        <!-- Card 5 -->
+        <button type="button"
+          class="cad-card group text-left rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] hover:border-[#3b7bb5] dark:hover:border-[#7db7e8] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7db7e8]/50"
+          data-title="Curved U-Channel Balance Beam"
+          data-caption="Low-mass ~60 g curved track guiding a 2.7 g ping pong ball straight toward the HC-SR04 ultrasonic sensor. Printed with 2 walls and 8% infill to minimize rotational inertia."
+          data-file="images/beam.png">
+          <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#141820] relative border-b border-gray-200 dark:border-[#272c36] overflow-hidden">
+            <img src="images/beam.png" alt="Curved U-Channel Balance Beam CAD Render"
+                 class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300" />
+          </div>
+          <div class="p-4">
+            <h3 class="font-semibold text-sm text-gray-900 dark:text-white group-hover:text-[#3b7bb5] dark:group-hover:text-[#7db7e8] transition-colors">
+              Curved U-Channel Balance Beam
+            </h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Low-mass 60 g track guiding the ping pong ball cleanly to the sensor.
+            </p>
+          </div>
+        </button>
+
+      </div>
+
+      <!-- Hardware & Tools Pill List -->
+      <div class="mt-8 flex flex-wrap items-center gap-2">
+        <span class="text-xs font-mono text-gray-500 dark:text-gray-400 mr-2">Hardware &amp; Tools:</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">Freenove ESP32-S3 WROOM</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">HC-SR04 Ultrasonic Sensor</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">MG90S Metal-Gear Micro Servo</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">Onshape CAD</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">QIDI Q2 3D Printer</span>
+        <span class="px-3 py-1 rounded-full text-xs font-mono bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-gray-700 dark:text-gray-300">M4 Fasteners &amp; Jam Nuts</span>
+      </div>
+    </section>
+
+    <!-- 3. ENGINEERING BUILD LOG & DEBUGGING NOTES -->
+    <section id="build-log" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
+      <div class="mb-8">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">02 / Engineering Notes</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Build Log &amp; Debugging</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- Control & Firmware Iterations -->
+        <div class="p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="flex items-center justify-between mb-6 pb-4 border-b border-gray-200 dark:border-[#272c36]">
+            <h3 class="font-semibold text-base text-gray-900 dark:text-white">Control &amp; Firmware Iterations</h3>
+            <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-[#3b7bb5]/10 text-[#2c6294] dark:bg-[#7db7e8]/10 dark:text-[#7db7e8]">
+              ESP32-S3 / C++
+            </span>
+          </div>
+
+          <ol class="relative border-l border-gray-200 dark:border-[#272c36] ml-2 space-y-6">
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-gray-100 dark:bg-[#272c36] ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-gray-600 dark:text-gray-300">1</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Initial Instability</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Early runs swung excessively from end to end and overshot the setpoint uncontrollably.
+              </p>
+            </li>
+
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-gray-100 dark:bg-[#272c36] ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-gray-600 dark:text-gray-300">2</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Asymmetric Slamming</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                The beam would catch itself before hitting one side, then slam violently against the opposite wall.
+              </p>
+            </li>
+
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-[#3b7bb5]/20 dark:bg-[#7db7e8]/20 ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-[#2c6294] dark:text-[#7db7e8]">3</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">
+                Fixing <code class="font-mono text-xs px-1 py-0.5 rounded bg-gray-100 dark:bg-[#111419]">dt</code> Unit Mismatch
+              </h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Changed <code class="font-mono text-xs">dt</code> in the PID function from <code class="font-mono text-xs">20</code> (milliseconds) to <code class="font-mono text-xs">0.02</code> (seconds) so the derivative and integral terms scaled properly.
+              </p>
+            </li>
+
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-[#3b7bb5]/20 dark:bg-[#7db7e8]/20 ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-[#2c6294] dark:text-[#7db7e8]">4</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">
+                Adding the <code class="font-mono text-xs px-1 py-0.5 rounded bg-gray-100 dark:bg-[#111419]">+90°</code> Neutral Offset
+              </h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Added <code class="font-mono text-xs">+ 90</code> to the PID output calculation. Without this offset, small required tilts were forced toward <code class="font-mono text-xs">30°</code>; centering at <code class="font-mono text-xs">90°</code> made every correction relative to level, immediately producing symmetric oscillation without slamming.
+              </p>
+            </li>
+
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-gray-100 dark:bg-[#272c36] ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-gray-600 dark:text-gray-300">5</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Gain Tuning</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Iterated on damping until settling on <code class="font-mono text-xs text-[#2c6294] dark:text-[#7db7e8]">Kp = 0.9</code>, <code class="font-mono text-xs text-[#2c6294] dark:text-[#7db7e8]">Ki = 0.05</code>, <code class="font-mono text-xs text-[#2c6294] dark:text-[#7db7e8]">Kd = 0.3</code> for smooth, repeatable convergence.
+              </p>
+            </li>
+
+            <li class="ml-5">
+              <span class="absolute -left-2 flex items-center justify-center w-4 h-4 rounded-full bg-gray-100 dark:bg-[#272c36] ring-4 ring-white dark:ring-[#191d24] text-[10px] font-mono text-gray-600 dark:text-gray-300">6</span>
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Removing Blocking Delays</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Stripped the blocking <code class="font-mono text-xs">delay(100)</code> inside <code class="font-mono text-xs">getDistance()</code> so ultrasonic sampling stays fast and responsive inside the 50&nbsp;Hz loop.
+              </p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Mechanical & Manufacturing Fixes -->
+        <div class="p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="flex items-center justify-between mb-6 pb-4 border-b border-gray-200 dark:border-[#272c36]">
+            <h3 class="font-semibold text-base text-gray-900 dark:text-white">Mechanical &amp; Manufacturing Fixes</h3>
+            <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-gray-100 dark:bg-[#272c36] text-gray-600 dark:text-gray-300">
+              Hardware / Print
+            </span>
+          </div>
+
+          <ul class="space-y-4">
+            <li class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Servo Gear Failure</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Original 9g plastic-gear micro servo stripped/jammed (high-pitched whirring and hard spots when rotated by hand). Upgraded to a drop-in <strong>MG90S metal-gear servo</strong>.
+              </p>
+            </li>
+
+            <li class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Linkage Backlash</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Replaced the temporary bent paperclip pushrod with a rigid 3D-printed clevis link to eliminate slop and side-to-side twist on direction reversals.
+              </p>
+            </li>
+
+            <li class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Servo Holder Orientation &amp; Alignment</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Reworked the servo mount to sit compactly and coplanar with the beam centerline so the pushrod transfers force purely in one vertical plane.
+              </p>
+            </li>
+
+            <li class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">Pivot Fastener Loosening</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Used dual M4 jam nuts on the center pivot bolt so the beam stays free-swinging without walking loose over repeated tilts.
+              </p>
+            </li>
+
+            <li class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <h4 class="text-sm font-semibold text-gray-900 dark:text-white">3D Print Quality</h4>
+              <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 mt-1">
+                Fixed stringing and bed lift on long parts by adding brims and tuning walls/infill (<span class="font-mono text-xs">2 walls / 8% infill</span> for the moving beam; <span class="font-mono text-xs">3–4 walls / 15% infill</span> for the stationary baseplate).
+              </p>
+            </li>
+
+            <li class="p-3.5 rounded-lg bg-[#3b7bb5]/5 dark:bg-[#7db7e8]/5 border border-[#3b7bb5]/20 dark:border-[#7db7e8]/20">
+              <h4 class="text-sm font-semibold text-[#2c6294] dark:text-[#7db7e8]">Key Takeaway</h4>
+              <p class="text-xs sm:text-sm text-gray-700 dark:text-gray-300 mt-1">
+                Tuning PID gains while mechanical or offset bugs (like missing the <code class="font-mono text-xs">+90°</code> neutral offset) are baked in wastes hours—always verify geometry and neutral points first.
+              </p>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. FIRMWARE ARCHITECTURE & DESIGN DECISIONS -->
+    <section id="architecture" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
+      <div class="mb-8">
+        <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">03 / Firmware &amp; Control Loop</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Code Evolution &amp; Design Decisions</h2>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 max-w-2xl">
+          How the ESP32-S3 firmware evolved from a rough blocking test script into a non-blocking, tunable 50&nbsp;Hz PID controller with ultrasonic signal conditioning.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- Card 1: EMA Filtering & Sensor Conditioning -->
+        <div class="p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-semibold text-base text-gray-900 dark:text-white">1. Ultrasonic Filtering (<code class="font-mono text-xs text-[#2c6294] dark:text-[#7db7e8]">updateEma()</code>)</h3>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-gray-100 dark:bg-[#272c36] text-gray-600 dark:text-gray-300">alpha = 0.3</span>
+          </div>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+            HC-SR04 readings can spike or drop to zero on a moving ping pong ball. Rather than letting noisy jumps slam the derivative term, I implemented an Exponential Moving Average (EMA) filter paired with a <code class="font-mono text-xs">4000&nbsp;µs</code> echo timeout and a <code class="font-mono text-xs">0–32&nbsp;cm</code> clamp. If an echo misses (<code class="font-mono text-xs">duration &lt;= 0</code>), it safely falls back to <code class="font-mono text-xs">prevDist</code> instead of reporting zero.
+          </p>
+          <pre class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#111419] border border-gray-200 dark:border-[#272c36] overflow-x-auto text-xs font-mono text-gray-800 dark:text-gray-300 leading-relaxed"><code>float updateEma(float x) {
+  if (!initialized) { y = x; initialized = true; return y; }
+  if (x == 0.0) return 0.0;
+  y = alpha * x + (1.0f - alpha) * y;
+  return y;
+}</code></pre>
+        </div>
+
+        <!-- Card 2: Fixed-Timestep PID & +90° Centering -->
+        <div class="p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-semibold text-base text-gray-900 dark:text-white">2. Fixed-dt PID &amp; +90° Neutral Offset</h3>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-[#3b7bb5]/10 text-[#2c6294] dark:bg-[#7db7e8]/10 dark:text-[#7db7e8]">dt = 0.02 s</span>
+          </div>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-4">
+            Two major math bugs were resolved here: scaling <code class="font-mono text-xs">dt</code> to seconds (<code class="font-mono text-xs">0.02</code> instead of <code class="font-mono text-xs">20&nbsp;ms</code>), and adding <code class="font-mono text-xs">+ 90</code> so all corrections are centered around the beam&rsquo;s level neutral point. Clamping the final output between <code class="font-mono text-xs">30°</code> and <code class="font-mono text-xs">150°</code> keeps the MG90S servo strictly inside safe mechanical limits.
+          </p>
+          <pre class="p-3.5 rounded-lg bg-gray-50 dark:bg-[#111419] border border-gray-200 dark:border-[#272c36] overflow-x-auto text-xs font-mono text-gray-800 dark:text-gray-300 leading-relaxed"><code>error = dist - SETPOINT; // 17.0 cm
+integral += error * 0.02;
+derivative = (error - previous_error) / 0.02;
+output = Kp * error + Ki * integral + Kd * derivative + 90;
+output = constrain(output, MIN_ANGLE, MAX_ANGLE);</code></pre>
+        </div>
+
+        <!-- Card 3: Live Serial Tuning Interface -->
+        <div class="lg:col-span-2 p-6 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <h3 class="font-semibold text-base text-gray-900 dark:text-white">3. Live Serial CLI for Rapid PID Tuning</h3>
+            <span class="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-gray-100 dark:bg-[#272c36] text-gray-600 dark:text-gray-300 self-start sm:self-auto">
+              Zero-Reflash Workflow
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-gray-600 dark:text-gray-400 leading-relaxed mb-5">
+            Reflashing the ESP32-S3 for every gain tweak slowed down tuning dramatically. I built a lightweight single-character Serial command parser inside the non-blocking <code class="font-mono text-xs">loop()</code> so I could adjust gains, test end stops, and start/stop balancing on the fly—making it easy to iterate to <code class="font-mono text-xs text-[#2c6294] dark:text-[#7db7e8]">Kp = 0.9, Ki = 0.05, Kd = 0.3</code>.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs font-mono">
+            <div class="p-3 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <span class="text-[#2c6294] dark:text-[#7db7e8] font-semibold">g / s</span>
+              <p class="text-gray-500 dark:text-gray-400 mt-1 font-sans">Go / Stop PID loop</p>
+            </div>
+            <div class="p-3 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <span class="text-[#2c6294] dark:text-[#7db7e8] font-semibold">p / i / d + val</span>
+              <p class="text-gray-500 dark:text-gray-400 mt-1 font-sans">Live-update Kp, Ki, Kd</p>
+            </div>
+            <div class="p-3 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <span class="text-[#2c6294] dark:text-[#7db7e8] font-semibold">n / r / x</span>
+              <p class="text-gray-500 dark:text-gray-400 mt-1 font-sans">Jump to 30° / 90° / 150°</p>
+            </div>
+            <div class="p-3 rounded-lg bg-gray-50 dark:bg-[#141820] border border-gray-200/80 dark:border-[#272c36]">
+              <span class="text-[#2c6294] dark:text-[#7db7e8] font-semibold">l + angle</span>
+              <p class="text-gray-500 dark:text-gray-400 mt-1 font-sans">Manual angle override</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. MEDIA & DEMOS -->
+    <section id="media" class="py-16 border-b border-gray-200 dark:border-[#272c36]">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs font-mono uppercase tracking-wider text-[#3b7bb5] dark:text-[#7db7e8] mb-1.5">04 / Videos &amp; Filtering</p>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Media &amp; Demos</h2>
+        </div>
+
+        <!-- Collapsible Upload Note -->
+        <button id="embedToggle" type="button"
+          class="self-start sm:self-auto text-xs font-mono text-[#3b7bb5] dark:text-[#7db7e8] hover:underline flex items-center gap-1">
+          <span>How to add Google Drive / YouTube videos</span>
+          <svg id="embedChevron" class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Collapsible Instructions Panel -->
+      <div id="embedHelp" class="hidden mb-6 p-4 rounded-xl bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] text-xs sm:text-sm text-gray-600 dark:text-gray-300">
+        <p class="font-medium text-gray-900 dark:text-white mb-1.5">Replacing a video placeholder with your upload:</p>
+        <ol class="list-decimal list-inside space-y-1 font-mono text-xs text-gray-600 dark:text-gray-400">
+          <li>For <strong>Google Drive</strong>: share as &ldquo;Anyone with the link&rdquo;, then replace <code class="text-[#3b7bb5] dark:text-[#7db7e8]">/view</code> with <code class="text-[#3b7bb5] dark:text-[#7db7e8]">/preview</code> inside an <code class="text-[#3b7bb5] dark:text-[#7db7e8]">&lt;iframe src="..."&gt;</code>.</li>
+          <li>For <strong>YouTube</strong>: click Share &rarr; Embed and paste the <code class="text-[#3b7bb5] dark:text-[#7db7e8]">&lt;iframe&gt;</code> inside the card&rsquo;s <code class="text-[#3b7bb5] dark:text-[#7db7e8]">aspect-video</code> div.</li>
+        </ol>
+      </div>
+
+      <!-- Video Placeholder Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Video Slot 1 -->
+        <div class="rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="aspect-video w-full bg-gray-100 dark:bg-[#141820] border-b border-gray-200 dark:border-[#272c36] flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-12 h-12 rounded-full bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] flex items-center justify-center mb-3 text-[#3b7bb5] dark:text-[#7db7e8]">
+              <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+            <p class="text-xs font-mono text-gray-500 dark:text-gray-400">Video Slot 01 &bull; Ready for Embed</p>
+            <p class="text-[11px] font-mono text-gray-400 dark:text-gray-500 mt-1">video_1 / Serial Plotter filtering clip</p>
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Ultrasonic Sensor Filtering &amp; Smoothing Demo</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Serial Plotter capture showing raw ultrasonic spikes filtered into a clean distance trace.
+            </p>
+          </div>
+        </div>
+
+        <!-- Video Slot 2 -->
+        <div class="rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="aspect-video w-full bg-gray-100 dark:bg-[#141820] border-b border-gray-200 dark:border-[#272c36] flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-12 h-12 rounded-full bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] flex items-center justify-center mb-3 text-[#3b7bb5] dark:text-[#7db7e8]">
+              <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+            <p class="text-xs font-mono text-gray-500 dark:text-gray-400">Video Slot 02 &bull; Ready for Embed</p>
+            <p class="text-[11px] font-mono text-gray-400 dark:text-gray-500 mt-1">Final Google Drive / YouTube clip</p>
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Closed-Loop Ball Balancing Run</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Ping pong ball settling smoothly at the target setpoint with tuned PID gains (0.9, 0.05, 0.3).
+            </p>
+          </div>
+        </div>
+
+        <!-- Video Slot 3 (Full Width Optional Comparison) -->
+        <div class="md:col-span-2 rounded-xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36]">
+          <div class="aspect-video sm:aspect-[21/7] w-full bg-gray-100 dark:bg-[#141820] border-b border-gray-200 dark:border-[#272c36] flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-11 h-11 rounded-full bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] flex items-center justify-center mb-2.5 text-[#3b7bb5] dark:text-[#7db7e8]">
+              <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </div>
+            <p class="text-xs font-mono text-gray-500 dark:text-gray-400">Video Slot 03 &bull; Optional Comparison</p>
+          </div>
+          <div class="p-4">
+            <h3 class="text-sm font-semibold text-gray-900 dark:text-white">Before vs. After: Asymmetric Slamming vs. Tuned +90° Offset</h3>
+            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">
+              Side-by-side clip illustrating how adding the neutral offset eliminated wall slamming and stabilized oscillation.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. FUTURE PROJECTS SECTION -->
+    <section class="py-16">
+      <div class="mb-8">
+        <p class="text-xs font-mono uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1.5">05 / Roadmap</p>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Future Projects</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-6 rounded-xl border border-dashed border-gray-300 dark:border-[#272c36] bg-transparent hover:border-[#3b7bb5]/60 dark:hover:border-[#7db7e8]/60 transition-colors">
+          <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-gray-100 dark:bg-[#191d24] text-gray-500 dark:text-gray-400 mb-3">
+            In Planning
+          </div>
+          <h3 class="text-base font-semibold text-gray-900 dark:text-white">Upcoming Project #02 &mdash; 2D Pen Plotter</h3>
+          <p class="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mt-1.5">
+            Custom Cartesian gantry and stepper-driven plotting system exploring motion planning, belt tensioning, and G-code parsing.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-xl border border-dashed border-gray-300 dark:border-[#272c36] bg-transparent hover:border-[#3b7bb5]/60 dark:hover:border-[#7db7e8]/60 transition-colors">
+          <div class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-gray-100 dark:bg-[#191d24] text-gray-500 dark:text-gray-400 mb-3">
+            Open Slot
+          </div>
+          <h3 class="text-base font-semibold text-gray-900 dark:text-white">Project Slot #03 &mdash; Coming Soon</h3>
+          <p class="text-xs sm:text-sm text-gray-500 dark:text-gray-400 mt-1.5">
+            Reserved for future embedded control, robotics, or custom PCB prototyping write-ups.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="border-t border-gray-200 dark:border-[#272c36] py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 dark:text-gray-400">
+      <p>&copy; <span id="year">2026</span> Louis Nambajimana</p>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/louisnamb/PID-Controlled-Beam/tree/main" target="_blank" rel="noopener noreferrer"
+           class="hover:text-gray-900 dark:hover:text-[#7db7e8] transition-colors">
+          GitHub Repository
+        </a>
+        <span class="hidden sm:inline text-gray-300 dark:text-[#272c36]">|</span>
+        <span>Built for easy GitHub Pages hosting</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CAD LIGHTBOX MODAL -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="relative w-full max-w-4xl rounded-2xl overflow-hidden bg-white dark:bg-[#191d24] border border-gray-200 dark:border-[#272c36] shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-gray-200 dark:border-[#272c36]">
+        <h3 id="lightboxTitle" class="text-sm sm:text-base font-semibold text-gray-900 dark:text-white">CAD Part</h3>
+        <button id="closeLightbox" type="button" aria-label="Close lightbox"
+          class="p-1.5 rounded-lg text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-[#272c36] transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="aspect-video w-full cad-grid-dark bg-gray-100 dark:bg-[#111419] flex items-center justify-center overflow-hidden">
+        <img id="lightboxImg" src="" alt="" class="w-full h-full object-contain" />
+      </div>
+      <div class="px-5 py-4 bg-white dark:bg-[#191d24] border-t border-gray-200 dark:border-[#272c36]">
+        <p id="lightboxCaption" class="text-xs sm:text-sm text-gray-600 dark:text-gray-300 leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Vanilla JavaScript -->
+  <script>
+    // 1. Dynamic Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 2. Light / Dark Theme Toggle (defaults to dark slate)
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme === 'light') {
+      html.classList.remove('dark');
+      html.classList.add('light');
+    } else {
+      html.classList.add('dark');
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isDark = html.classList.toggle('dark');
+      html.classList.toggle('light', !isDark);
+      localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+    });
+
+    // 3. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // 4. Collapsible Video Embed Instructions
+    const embedToggle = document.getElementById('embedToggle');
+    const embedHelp = document.getElementById('embedHelp');
+    const embedChevron = document.getElementById('embedChevron');
+    embedToggle.addEventListener('click', () => {
+      embedHelp.classList.toggle('hidden');
+      embedChevron.classList.toggle('rotate-180');
+    });
+
+    // 5. CAD Gallery Lightbox Modal
+    const lightbox = document.getElementById('lightbox');
+    const lightboxTitle = document.getElementById('lightboxTitle');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const closeLightbox = document.getElementById('closeLightbox');
+
+    function openModal(title, caption, file) {
+      lightboxTitle.textContent = title;
+      lightboxCaption.textContent = caption;
+      lightboxImg.src = file;
+      lightboxImg.alt = title;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.classList.add('lightbox-open');
+    }
+
+    function closeModal() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      document.body.classList.remove('lightbox-open');
+    }
+
+    document.querySelectorAll('.cad-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        openModal(card.dataset.title, card.dataset.caption, card.dataset.file);
+      });
+    });
+
+    closeLightbox.addEventListener('click', closeModal);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeModal();
+    });
+  </script>
+</body>
+</html>
